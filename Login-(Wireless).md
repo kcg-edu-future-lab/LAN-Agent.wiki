@@ -1,5 +1,14 @@
-## Wireless LAN
+## URI
 https://wlc.int.kcg.edu/login.html
+
+## HTTP
+
+```
+POST
+Content-Type:application/x-www-form-urlencoded
+Body:
+buttonClicked=4&err_flag=0&err_msg=&info_flag=0&info_msg=&redirect_url=&username=user&password=pass
+```
 
 ## Result for Cases
 https://github.com/sakapon/WLC-Agent/tree/master/Documents/HTML
