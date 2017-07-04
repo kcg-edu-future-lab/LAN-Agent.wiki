@@ -6,7 +6,7 @@ https://wlc.int.kcg.edu/login.html
 ```
 POST
 Content-Type:application/x-www-form-urlencoded
-Body:
+Content:
 buttonClicked=4&err_flag=0&err_msg=&info_flag=0&info_msg=&redirect_url=&username=user&password=pass
 ```
 
