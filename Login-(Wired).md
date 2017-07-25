@@ -15,3 +15,14 @@ name=user&pass=pass
 name:user
 pass:pass
 ```
+
+## Result for Cases
+https://github.com/sakapon/WLC-Agent/tree/master/Lab/HTML/Wired
+
+- Success.html
+  - `Correct Input`
+- Failure.html
+  - `Wrong Input`
+
+結果の HTML は、既にログイン済であるかどうかにかかわらない。  
+また、ログイン済の状態で不正な情報を送信しても、ログインは解除されない。
