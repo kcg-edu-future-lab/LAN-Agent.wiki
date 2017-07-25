@@ -1,6 +1,4 @@
-Cisco Wireless LAN Controller
-
-## URI
+Cisco Wireless LAN Controller  
 https://wlc.int.kcg.edu/login.html
 
 ## HTTP
@@ -13,6 +11,7 @@ Content:
 buttonClicked=4&err_flag=0&err_msg=&info_flag=0&info_msg=&redirect_url=&username=user&password=pass
 ```
 
+Content:
 ```
 buttonClicked:4
 err_flag:0
