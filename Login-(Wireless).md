@@ -32,3 +32,5 @@ https://github.com/sakapon/WLC-Agent/tree/master/Documents/HTML
   - `Login Required` and `Wrong Input`
 - Already.html
   - `Already Logged In`
+
+ログイン済の状態で不正な情報を送信しても、ログインは解除されない。
