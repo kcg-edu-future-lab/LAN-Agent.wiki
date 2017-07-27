@@ -24,7 +24,7 @@ password:pass
 ```
 
 ## Result for Cases
-https://github.com/sakapon/WLC-Agent/tree/master/Lab/HTML/Wireless
+[Result HTML](../tree/master/Lab/HTML/Wireless)
 
 - Success.html
   - `Login Required` and `Correct Input`
