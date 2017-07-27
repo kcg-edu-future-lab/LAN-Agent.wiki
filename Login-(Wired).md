@@ -18,7 +18,7 @@ pass:pass
 ```
 
 ## Result for Cases
-https://github.com/sakapon/WLC-Agent/tree/master/Lab/HTML/Wired
+[Result HTML](../tree/master/Lab/HTML/Wired)
 
 - Success.html
   - `Correct Input`
