@@ -1,7 +1,7 @@
-Cisco Wireless LAN Controller  
+## Cisco Wireless LAN Controller (WLC)
 https://wlc.int.kcg.edu/login.html
 
-## HTTP
+### HTTP
 
 ```
 https://wlc.int.kcg.edu/login.html
@@ -23,7 +23,7 @@ username:user
 password:pass
 ```
 
-## Result for Cases
+### Result for Cases
 [Result HTML](../tree/master/Lab/HTML/Wireless)
 
 - Success.html
